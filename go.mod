@@ -7,7 +7,7 @@ require (
 	github.com/agnivade/levenshtein v1.2.0
 	github.com/andybalholm/cascadia v1.3.3
 	github.com/muesli/termenv v0.15.2
-	github.com/sebdah/goldie/v2 v2.5.5
+	github.com/sebdah/goldie/v2 v2.8.0
 	github.com/yuin/goldmark v1.7.8
 	golang.org/x/net v0.33.0
 )
