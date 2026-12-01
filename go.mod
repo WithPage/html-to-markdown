@@ -8,7 +8,7 @@ require (
 	github.com/andybalholm/cascadia v1.3.3
 	github.com/muesli/termenv v0.15.2
 	github.com/sebdah/goldie/v2 v2.5.5
-	github.com/yuin/goldmark v1.7.8
+	github.com/yuin/goldmark v1.8.7
 	golang.org/x/net v0.33.0
 )
 
